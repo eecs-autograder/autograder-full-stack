@@ -1,4 +1,4 @@
-FROM nginx:1.25
+FROM nginx:1.30
 
 RUN mkdir -p /etc/nginx/ssl/
 RUN apt-get update --fix-missing
